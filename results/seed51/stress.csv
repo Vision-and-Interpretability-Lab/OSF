@@ -1,0 +1,5 @@
+seed,variant,auroc,cert_ok,cert_viol
+51,main,0.9814759253703148,,
+51,persistence,0.878410063228545,,
+51,burst,0.9811647831449812,,
+51,shift_plus015_nominal_cert,,False,inf
