@@ -154,8 +154,8 @@ redaction when the bound is loose. See `frontier.png`.
 
 Repeated disclosures at eps 0.5 (mean over seeds, 400 test persons):
 
-| T | bound T*eps | mean |loss| |
-|---|-------------|------------|
+| T | bound T*eps | mean abs LR |
+|---|-------------|-------------|
 | 1 | 0.5 | 0.40 |
 | 4 | 2.0 | 0.74 |
 | 14 | 7.0 | 1.60 |
